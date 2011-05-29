@@ -41,3 +41,16 @@ application = webapp.WSGIApplication(
 				      ('/todos\/?([0-9]*)', RESTfulHandler)],
 				      debug=True)
 ```
+
+I'm saving the todos into GAE Datastore by using this structure:
+
+```
+class TodoList(db.Model):
+    timestamp = db.DateTimeProperty(auto_now_add=True)
+
+class Todos(db.Model):
+    todolist = db.ReferenceProperty(TodoList)
+    order = db.IntegerProperty()
+    content = db.StringProperty()
+    done = db.BooleanProperty()
+```
