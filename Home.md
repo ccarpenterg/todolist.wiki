@@ -1,4 +1,6 @@
-![Google App Engine](http://code.google.com/intl/en/appengine/images/appengine_lowres.png)  ![Backbone.js](http://documentcloud.github.com/backbone/docs/images/backbone.png)  ![Google App Engine](http://code.google.com/intl/en/appengine/images/appengine_lowres.png)
+![Backbone.js](http://documentcloud.github.com/backbone/docs/images/backbone.png)  ![Google App Engine](http://code.google.com/intl/en/appengine/images/appengine_lowres.png)
+
+# Backbone.js + Google App Engine
 
 Working demo here: [[http://todolist-app.appspot.com/]]
 
