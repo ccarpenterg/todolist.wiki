@@ -6,6 +6,6 @@ Welcome to the todolist wiki!
 - **delete -> DELETE** /collection/id
 
 
-`class RESTfulHandler(webapp.RequestHandler):
-    def get(self, id):
-        ...`
+`class RESTfulHandler(webapp.RequestHandler):`
+    `def get(self, id):`
+        `...`
