@@ -7,7 +7,7 @@ From the Backbone.js documentation:
 
 So I've created a RESTful handler with a [function](http://code.google.com/intl/en/appengine/docs/python/tools/webapp/requesthandlers.html) for each HTTP method ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)):
 
-```
+```py
 class RESTfulHandler(webapp.RequestHandler):
     def get(self, id):
         ...
