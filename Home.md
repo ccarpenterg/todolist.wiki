@@ -1,10 +1,11 @@
-Welcome to the todolist wiki!
+From the Backbone.js documentation:
 
 - **read   -> GET** /collection[/id]
 - **create -> POST** /collection
 - **update -> PUT** /collection/id
 - **delete -> DELETE** /collection/id
 
+So I've created RESTful handler with a function for each HTTP method:
 
 ```
 class RESTfulHandler(webapp.RequestHandler):
