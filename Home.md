@@ -5,7 +5,7 @@ From the Backbone.js documentation:
 - **update -> PUT** /collection/id
 - **delete -> DELETE** /collection/id
 
-So I've created a RESTful handler with a [function](http://code.google.com/intl/en/appengine/docs/python/tools/webapp/requesthandlers.html) for each HTTP method:
+So I've created a RESTful handler with a [function](http://code.google.com/intl/en/appengine/docs/python/tools/webapp/requesthandlers.html) for each HTTP method ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)):
 
 ```
 class RESTfulHandler(webapp.RequestHandler):
