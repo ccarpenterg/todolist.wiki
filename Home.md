@@ -5,7 +5,8 @@
 Working demo here: [[http://todolist-app.appspot.com/]]
 
 Code here: [[https://github.com/ccarpenterg/todolist]]
-***
+
+I'm just learning to use the Backbone.js JavaScript framework and I was curious about making it work with Google App Engine. So I took the [Todos example application](http://documentcloud.github.com/backbone/examples/todos/index.html) and started to play.
 
 From the Backbone.js documentation:
 
