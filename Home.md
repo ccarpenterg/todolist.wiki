@@ -32,3 +32,12 @@ window.TodoList = Backbone.Collection.extend({
 
     url: '/todos',
 ```
+
+Then I mapped the URL path to the RESTfulHandler:
+
+```
+application = webapp.WSGIApplication(
+				     [('/', MainHandler),
+				      ('/todos\/?([0-9]*)', RESTfulHandler)],
+				      debug=True)
+```
