@@ -18,3 +18,17 @@ class RESTfulHandler(webapp.RequestHandler):
     def delete(self, id):
         ...
 ```
+
+In order to map the collection to the GAE Datastore I've removed the backbone-localstorage.js file and mapped the collection to the url /todos.
+
+```
+window.TodoList = Backbone.Collection.extend({
+
+    // Reference to this collection's model.
+    model: Todo,
+
+    // Save all of the todo items under the `"todos"` namespace.
+    //localStorage: new Store("todos"),
+
+    url: '/todos',
+```
