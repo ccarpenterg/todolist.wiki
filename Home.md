@@ -5,7 +5,7 @@ From the Backbone.js documentation:
 - **update -> PUT** /collection/id
 - **delete -> DELETE** /collection/id
 
-So I've created RESTful handler with a [function](http://code.google.com/intl/en/appengine/docs/python/tools/webapp/requesthandlers.html) for each HTTP method:
+So I've created a RESTful handler with a [function](http://code.google.com/intl/en/appengine/docs/python/tools/webapp/requesthandlers.html) for each HTTP method:
 
 ```
 class RESTfulHandler(webapp.RequestHandler):
@@ -19,7 +19,7 @@ class RESTfulHandler(webapp.RequestHandler):
         ...
 ```
 
-In order to map the collection to the GAE Datastore I've removed the backbone-localstorage.js file and mapped the collection to the url ```/todos```.
+In order to point the collection to the GAE Datastore I've removed the backbone-localstorage.js file and mapped the collection to the url ```/todos```.
 
 ```
 window.TodoList = Backbone.Collection.extend({
