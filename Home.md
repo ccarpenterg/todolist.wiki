@@ -17,7 +17,7 @@ From the Backbone.js documentation:
 - **update -> PUT** /collection/id
 - **delete -> DELETE** /collection/id
 
-So I've created a RESTful handler with a [function](http://code.google.com/intl/en/appengine/docs/python/tools/webapp/requesthandlers.html) for each HTTP method ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)):
+So I've created a RESTful handler with one [function](http://code.google.com/intl/en/appengine/docs/python/tools/webapp/requesthandlers.html) for each HTTP method ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)):
 
 ```py
 class RESTfulHandler(webapp.RequestHandler):
@@ -67,4 +67,4 @@ class Todos(db.Model):
     done = db.BooleanProperty()
 ```
 
-A persistent cookie is set and the TodoList's key is used as the value.
+A persistent cookie is set and the TodoList's key is used as the value. So the user can only access their todos and can view them in the future.
