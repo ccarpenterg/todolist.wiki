@@ -68,3 +68,18 @@ class Todos(db.Model):
 ```
 
 A persistent cookie is set and the TodoList's key is used as the value. So the user can only access their todos and can view them in the future.
+
+```
+class MainHandler(webapp.RequestHandler):
+    def get(self):
+	if self.request.cookies.get('todos', None) == None:
+	    todolist = TodoList()
+	    todolist.put()
+	    cookie = Cookie.SimpleCookie()
+	    cookie['todos'] = todolist.key().__str__()
+	    cookie['todos']['expires'] = datetime(2014, 1, 1).strftime('%a, %d %b %Y %H:%M:%S')
+	    cookie['todos']['path'] = '/'
+	    self.response.headers.add_header('Set-Cookie', cookie['todos'].OutputString())
+	path = os.path.join(os.path.dirname(__file__), 'index.html')
+	self.response.out.write(template.render(path, None))
+```
