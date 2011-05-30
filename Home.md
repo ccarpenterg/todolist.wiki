@@ -67,7 +67,7 @@ class Todos(db.Model):
     done = db.BooleanProperty()
 ```
 
-A persistent cookie is set and the TodoList's key is used as the value. So the user can only access their todos and can view them in the future ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)).
+A persistent cookie is set and the TodoList's key is used as the value. So the user can only access her todos and can view them in the future ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)).
 
 ```
 class MainHandler(webapp.RequestHandler):
@@ -84,4 +84,4 @@ class MainHandler(webapp.RequestHandler):
 	self.response.out.write(template.render(path, None))
 ```
 
-Demo here: [[http://todolist-app.appspot.com/]]
+Try the demo here: [[http://todolist-app.appspot.com/]]
