@@ -45,7 +45,7 @@ window.TodoList = Backbone.Collection.extend({
     url: '/todos',
 ```
 
-Then I mapped the URL path to the RESTfulHandler:
+Then I mapped the URL path to the RESTfulHandler ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)):
 
 ```
 application = webapp.WSGIApplication(
@@ -54,7 +54,7 @@ application = webapp.WSGIApplication(
 				      debug=True)
 ```
 
-I'm saving the todos into GAE Datastore by using these structures:
+I'm saving the todos into GAE Datastore by using these structures ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)):
 
 ```
 class TodoList(db.Model):
@@ -67,7 +67,7 @@ class Todos(db.Model):
     done = db.BooleanProperty()
 ```
 
-A persistent cookie is set and the TodoList's key is used as the value. So the user can only access their todos and can view them in the future.
+A persistent cookie is set and the TodoList's key is used as the value. So the user can only access their todos and can view them in the future ([main.py](https://github.com/ccarpenterg/todolist/blob/master/main.py)).
 
 ```
 class MainHandler(webapp.RequestHandler):
