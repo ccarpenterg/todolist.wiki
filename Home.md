@@ -67,4 +67,4 @@ class Todos(db.Model):
     done = db.BooleanProperty()
 ```
 
-A persistent cookie is set and the TodoList's key is used as the value so the user
+A persistent cookie is set and the TodoList's key is used as the value.
