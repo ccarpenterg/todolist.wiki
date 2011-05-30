@@ -31,7 +31,7 @@ class RESTfulHandler(webapp.RequestHandler):
         ...
 ```
 
-In order to point the collection to the GAE Datastore I've removed the backbone-localstorage.js file dependency and mapped the collection to the url ```/todos``` ([todos.js](https://github.com/ccarpenterg/todolist/blob/master/js/todos.js)).
+In order to point the collection to the [GAE Datastore](http://code.google.com/appengine/docs/python/datastore/) I've removed the backbone-localstorage.js file dependency and mapped the collection to the url ```/todos``` ([todos.js](https://github.com/ccarpenterg/todolist/blob/master/js/todos.js)).
 
 ```js
 window.TodoList = Backbone.Collection.extend({
