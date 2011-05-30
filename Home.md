@@ -54,7 +54,7 @@ application = webapp.WSGIApplication(
 				      debug=True)
 ```
 
-I'm saving the todos into GAE Datastore by using this structure:
+I'm saving the todos into GAE Datastore by using these structures:
 
 ```
 class TodoList(db.Model):
@@ -66,3 +66,5 @@ class Todos(db.Model):
     content = db.StringProperty()
     done = db.BooleanProperty()
 ```
+
+A persistent cookie is set and the TodoList's key is used as the value so the user
