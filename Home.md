@@ -8,6 +8,8 @@ Code here: [[https://github.com/ccarpenterg/todolist]]
 
 I'm just learning to use the Backbone.js JavaScript framework and I was curious about making it work with Google App Engine. So I took the [Todos example application](http://documentcloud.github.com/backbone/examples/todos/index.html) and started to play.
 
+Everything you have to know about how to construct the RESTful Handler is in the [**Backbone.sync** documentation](http://documentcloud.github.com/backbone/#Sync).
+
 From the Backbone.js documentation:
 
 - **read   -> GET** /collection[/id]
