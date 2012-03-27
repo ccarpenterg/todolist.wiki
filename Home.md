@@ -1,4 +1,4 @@
-![Backbone.js](http://documentcloud.github.com/backbone/docs/images/backbone.png)  ![Google App Engine](http://code.google.com/intl/en/appengine/images/appengine_lowres.png)
+![Backbone.js](http://documentcloud.github.com/backbone/docs/images/backbone.png)  ![Google App Engine](http://upload.wikimedia.org/wikipedia/en/3/38/Google_App_Engine_Logo.png)
 
 # Backbone.js + Google App Engine
 
