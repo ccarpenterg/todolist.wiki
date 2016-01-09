@@ -85,3 +85,7 @@ class MainHandler(webapp.RequestHandler):
 ```
 
 Try the demo here: [[http://todolist-app.appspot.com/]]
+
+Backbone.JS Courses Training
+
+[Backbone.JS Training in Chennai](http://javascripttrainingcourses.com/JS/BackboneJS-Training)
